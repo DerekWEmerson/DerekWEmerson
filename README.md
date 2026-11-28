@@ -9,19 +9,19 @@ I enjoy the creative process behind software engineering, from figuring out how 
 
 ## 💻 Featured Projects
 
-### [Group Coordination API](REPOSITORY_URL)
+### [Group Coordination API](https://github.com/DerekWEmerson/Group-Coordination-API)
 
 A backend application designed to simplify collaborative scheduling and group organization, featuring a 40+ endpoint REST API, role-based authorization, a 12-table relational database, and timezone-aware availability management.
 
 **Stack:** Python, FastAPI, SQLite, Pydantic
 
-### [Culinary RAG Assistant](REPOSITORY_URL)
+### [Culinary RAG Assistant](https://github.com/DerekWEmerson/Cullinary-RAG-Assistant)
 
 An AI-powered culinary assistant featuring multi-format document ingestion, semantic search, source-grounded answers, a 13K-row recipe dataset, and a repeatable retrieval and response evaluation harness.
 
 **Stack:** Python, Pinecone, OpenAI API, Docling
 
-### [Discord House Bot](REPOSITORY_URL)
+### [Discord House Bot](https://github.com/DerekWEmerson/WAANDS-Discord-House-Bot)
 
 A customized, event-driven Discord bot that gamifies study group participation through a Hogwarts-inspired house system themed around our Dungeons & Dragons campaign, featuring automated rewards, activity tracking, and interactive leaderboards.
 
@@ -85,4 +85,4 @@ My infrastructure management experience has given me a practical understanding o
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/derekwemerson/)
