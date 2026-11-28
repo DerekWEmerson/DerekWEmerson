@@ -1,3 +1,4 @@
+
 # Hi there! 👋
 
 I'm a software developer with a background in infrastructure management, analytics, and education. My main interests are backend engineering, application design, and building reliable software that's intuitive to use.
@@ -5,6 +6,26 @@ I'm a software developer with a background in infrastructure management, analyti
 My journey into technology started with gaming and experimentation, eventually leading to 5+ years of experience managing production infrastructure for an online gaming community of 400+ users.
 
 I enjoy the creative process behind software engineering, from figuring out how different components fit together to solving problems within technical constraints and making complex functionality simple to use. I value understanding not just how something works, but why it works and how it could work better.
+
+## 💻 Featured Projects
+
+### [Group Coordination API](REPOSITORY_URL)
+
+A backend application designed to simplify collaborative scheduling and group organization, featuring a 40+ endpoint REST API, role-based authorization, a 12-table relational database, and timezone-aware availability management.
+
+**Stack:** Python, FastAPI, SQLite, Pydantic
+
+### [Culinary RAG Assistant](REPOSITORY_URL)
+
+An AI-powered culinary assistant featuring multi-format document ingestion, semantic search, source-grounded answers, a 13K-row recipe dataset, and a repeatable retrieval and response evaluation harness.
+
+**Stack:** Python, Pinecone, OpenAI API, Docling
+
+### [Discord House Bot](REPOSITORY_URL)
+
+A customized, event-driven Discord bot that gamifies study group participation through a Hogwarts-inspired house system themed around our Dungeons & Dragons campaign, featuring automated rewards, activity tracking, and interactive leaderboards.
+
+**Stack:** JavaScript, Node.js, Discord.js, SQLite
 
 ## 🛠️ Technologies & Tools
 
@@ -23,7 +44,7 @@ I enjoy the creative process behind software engineering, from figuring out how 
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat&logo=discord&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-455A64?style=flat)
 
-**Databases**
+**Databases & Database Tools**
 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -38,13 +59,6 @@ I enjoy the creative process behind software engineering, from figuring out how 
 ![Docling](https://img.shields.io/badge/Docling-F97316?style=flat)
 ![Semantic Search](https://img.shields.io/badge/Semantic_Search-455A64?style=flat)
 
-**Development & Productivity Tools**
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat)
-
 **Infrastructure & Operations**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
@@ -53,59 +67,22 @@ I enjoy the creative process behind software engineering, from figuring out how 
 ![WinSCP](https://img.shields.io/badge/WinSCP-268B45?style=flat)
 ![VPS Administration](https://img.shields.io/badge/VPS_Administration-455A64?style=flat)
 
+**Development & Productivity Tools**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat)
+
 **Game Development**
 
 ![Unity](https://img.shields.io/badge/Unity-222222?style=flat&logo=unity&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
 
-## 💻 Featured Projects
-
-### [Group Coordination API](https://github.com/DerekWEmerson/Group-Coordination-API)
-A backend application designed to simplify collaborative scheduling and group organization.
-
-- 40+ REST API endpoints
-- Role-based authorization and expiring invitation tokens
-- 12-table relational database
-- Recurring scheduling and timezone-aware availability
-
-**Stack:** Python, FastAPI, SQLite, Pydantic
-
-### [Culinary RAG Assistant](https://github.com/DerekWEmerson/Cullinary-RAG-assistant)
-An AI-powered culinary assistant designed to make culinary knowledge more accessible through source-grounded answers.
-
-- Multi-format document ingestion and structured chunking
-- Semantic search and vector indexing
-- 13K-row recipe dataset
-- Repeatable retrieval and response evaluation harness
-
-**Stack:** Python, Pinecone, OpenAI API, Docling
-
-### [Discord House Bot](https://github.com/DerekWEmerson/WAANDS-Discord-House-Bot)
-A customized Discord bot that gamifies study group participation through a Hogwarts-inspired house system themed around our Dungeons & Dragons campaign.
-
-- Event-driven application architecture
-- Automated rewards and activity tracking
-- Interactive leaderboards
-- Persistent data storage and third-party API integrations
-
-**Stack:** JavaScript, Node.js, Discord.js, SQLite
-
 ## ⚙️ Infrastructure & Operations
 
-My infrastructure management experience has given me a practical understanding of what it takes to maintain systems that people depend on.
-
-- 5+ years of infrastructure management experience
-- Online gaming community of 400+ users
-- 99.5%+ uptime
-- Linux server administration and performance optimization
-- MySQL database administration, automation, and production updates
-
-## 🌱 What Drives Me
-
-I'm always looking to deepen my understanding of software engineering, explore new technologies, and turn creative ideas into well-designed systems.
-
-My background in analytics, digital marketing, and education influences how I approach problem-solving, communicate ideas, and consider the needs of the people using the software I build.
+My infrastructure management experience has given me a practical understanding of what it takes to maintain systems that people depend on. I've administered Linux servers and MySQL databases, developed operational automations, optimized system performance, and maintained 99.5%+ uptime.
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/derekwemerson/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](LINKEDIN_URL)
